@@ -20,12 +20,13 @@ html[dir="rtl"] .btn-arrow{transform:scaleX(-1);}
   box-shadow:0 20px 46px -34px #000;
 }
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:var(--nav-h);}
-.brand{display:flex;align-items:center;flex:none;}
+.brand{display:flex;align-items:center;gap:10px;flex:none;direction:ltr;}
 .logo-chip{
   display:inline-flex;align-items:center;justify-content:center;
   background:transparent;transition:transform .35s var(--ease);
 }
-.logo-chip img{height:64px;width:auto;object-fit:contain;}
+.logo-chip img{height:44px;width:auto;object-fit:contain;}
+.brand-name{font-family:'Montserrat','Poppins','Segoe UI',Arial,sans-serif;font-weight:800;font-size:.68rem;letter-spacing:.28em;line-height:1.2;color:#D4AF37;white-space:nowrap;}
 .brand:hover .logo-chip{transform:translateY(-1px);}
 
 .nav-links{display:flex;align-items:center;gap:4px;}
@@ -560,7 +561,7 @@ html[dir="rtl"] .btn-arrow{transform:scaleX(-1);}
 .footer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;padding-bottom:44px;align-items:start;}
 .footer-brand{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;}
 .footer-brand .footer-logo{display:flex;align-items:center;justify-content:center;margin-bottom:12px;}
-.footer-brand .footer-logo img{width:220px;max-width:100%;height:auto;object-fit:contain;}
+.footer-brand .footer-logo img{width:120px;max-width:100%;height:auto;object-fit:contain;}
 .footer-brand p{font-size:.88rem;color:#93a8b4;max-width:34ch;line-height:1.85;}
 .footer-col{min-width:0;}
 .footer-col h2{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:16px;font-weight:800;}
@@ -607,7 +608,13 @@ html[dir="rtl"] .btn-arrow{transform:scaleX(-1);}
   .nav-links{display:none;}
   .menu-btn{display:flex;}
   .mobile-menu{display:block;}
-  .logo-chip img{height:54px;}
+  .logo-chip img{height:40px;}
+}
+@media (max-width:480px){
+  .brand{gap:7px;}
+  .logo-chip img{height:34px;}
+  .brand-name{font-size:.61rem;}
+  .brand-name span{display:block;}
 }
 @media (max-width:760px){
   .shot-grid{
